@@ -40,7 +40,7 @@ Actor.main(async () => {
     if (!token) throw new Error('APIFY token ausente. Defina APIFY_TOKEN (Settings → Secrets) ou passe "apifyToken" no input.');
     const client = new ApifyClient({ token });
     log.info('A lançar apify/youtube-scraper...', { forwardInput });
-    const run = await client.actor('apify/youtube-scraper').start(forwardInput);
+    const run = await client.actor('streamers/youtube-scraper').start(forwardInput);
     const runId = run?.id || run?.data?.id;
     if (!runId) throw new Error('Não foi possível obter o runId (start).');
     const finished = await pollRunUntilDone(client, runId, pollSeconds, pollTimeoutSeconds);
