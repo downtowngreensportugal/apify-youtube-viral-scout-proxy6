@@ -1,0 +1,13 @@
+{
+  "name": "youtube-viral-scout-proxy",
+  "version": "0.3.1",
+  "type": "commonjs",
+  "description": "Wrapper actor for apify/youtube-scraper with viral scoring & filtering. v0.3.1 flat.",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "apify": "^3.1.13",
+    "apify-client": "^2.10.6"
+  }
+}
